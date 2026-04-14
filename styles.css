@@ -1,0 +1,224 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  margin: 0;
+  color: #000;
+}
+
+.ventana {
+  background: #0c0452;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.contenedor {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  width: min(90%, 820px);
+  height: auto;
+  min-height: 420px;
+  display: flex;
+  flex-direction: row;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+
+.ladoIzquierdo {
+  background: linear-gradient(160deg, #1a0533 0%, #0d0d3b 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  width: 38%;
+  gap: 0.75rem;
+}
+
+.ladoIzquierdo > h2,
+.ladoIzquierdo > p {
+  color: #fff;
+}
+
+.ladoIzquierdo > h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.ladoIzquierdo > p {
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.5;
+}
+
+.ladoDerecho {
+  background: transparent;
+  width: 62%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 2rem 1.5rem;
+}
+
+.datos > h2 {
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin: 0 0 1.25rem;
+  text-align: center;
+}
+
+.datos {
+  height: auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+}
+
+.ladoResultados {
+  margin-top: 15px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 1.25rem 1.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border-top: 1px solid rgba(255,255,255,0.07);
+  color: white;
+}
+
+input {
+  width: 85%;
+  padding: 10px 14px;
+  font-size: 15px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.07);
+  outline: none;
+  border: 1px solid rgba(255,255,255,0.15);
+  text-align: center;
+  color: #fff;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+input::placeholder {
+  color: rgba(255,255,255,0.35);
+}
+
+input:focus {
+  color: #fff;
+  border-color: rgba(255,255,255,0.4);
+  background: rgba(255,255,255,0.1);
+}
+
+button {
+  width: 85%;
+  padding: 10px 14px;
+  font-size: 15px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  font-weight: 500;
+  border: 1px solid rgba(255,255,255,0.2);
+  cursor: pointer;
+  letter-spacing: 0.03em;
+  transition: background 0.2s, transform 0.15s, border-color 0.2s;
+}
+
+button:hover {
+  background: rgba(255,255,255,0.18);
+  border-color: rgba(255,255,255,0.4);
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.salarioP {
+  color: #e8ff3a;
+  font-weight: 600;
+}
+
+.bonificacionP {
+  color: #2dff6e;
+  font-weight: 600;
+}
+
+.descuentoP {
+  color: #ff4d4d;
+  font-weight: 600;
+}
+
+.final {
+  color: #ffbe31;
+  font-weight: 600;
+}
+
+.mensaje {
+  font-size: 13px;
+  color: rgba(255,255,255,0.6);
+  margin: 4px 0;
+  font-family: verdana;
+  line-height: 1.5;
+}
+
+@media (max-width: 640px) {
+  .ventana {
+    align-items: flex-start;
+    padding: 1.25rem 0.75rem;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .contenedor {
+    flex-direction: column;
+    width: 100%;
+    min-height: auto;
+    border-radius: 16px;
+  }
+
+  .ladoIzquierdo {
+    width: 100%;
+    padding: 1.75rem 1.25rem;
+    border-radius: 0;
+  }
+
+  .ladoDerecho {
+    width: 100%;
+    padding: 1.25rem 1rem;
+  }
+
+  .ladoResultados {
+    font-size: 14px;
+    padding: 1rem 1.25rem;
+  }
+
+  input,
+  button {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .datos {
+    width: 100%;
+  }
+}
+.titulo{
+  color: #fff;
+}
